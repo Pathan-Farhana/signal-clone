@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: signal-clone-backend
+    env: docker
+    branch: main
+    dockerfilePath: backend/Dockerfile
+    plan: free
+    region: oregon
+    buildCommand: ""
+    startCommand: ""
+    envVars:
+      - key: FRONTEND_ORIGINS
+        value: "*"
